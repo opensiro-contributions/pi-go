@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "20261201T134250Z--owner-resume-pi-go",
+  "recorded_at": "2026-12-01T13:42:50.305903+00:00",
+  "actor": "owner via current ChatGPT request",
+  "kind": "DECISION",
+  "decision": "RESUME",
+  "case_id": "s4-next-run-model-transition-20261201",
+  "previous_owner_control": "PAUSE",
+  "previous_attention": "DORMANT",
+  "owner_control": "ALLOW",
+  "attention": "ACTIVE",
+  "owner_instruction": "RESUME dimetron/pi-go. Продолжи Roadmap до согласования публикации Issue.",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/pi-go/commit/8527e8ebfd1298691b39c0d53e5a7dbbf12399c6"
+  ],
+  "next_action": "Prepare exact publication proposal; no POST without separate approval"
+}

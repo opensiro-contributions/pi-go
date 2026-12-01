@@ -2,8 +2,8 @@
   "schema_version": 1,
   "original_repository": "dimetron/pi-go",
   "working_fork": "opensiro-contributions/pi-go",
-  "attention": "DORMANT",
-  "owner_control": "PAUSE",
-  "last_event_id": "20261201-pi-go-initial-roadmap",
-  "updated_at": "2026-12-01T13:27:35.025356+00:00"
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "last_event_id": "20261201T134250Z--owner-resume-pi-go",
+  "updated_at": "2026-12-01T13:42:50.305903+00:00"
 }
