@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "20261201-pi-go-initial-roadmap",
+  "recorded_at": "2026-12-01T13:27:35.025356+00:00",
+  "actor": "chatgpt",
+  "kind": "DECISION",
+  "decision": "INITIAL_ROADMAP_BOOTSTRAP_DORMANT_PAUSE",
+  "case_id": "s4-next-run-model-transition-20261201",
+  "evidence_urls": [
+    "https://github.com/dimetron/pi-go/tree/660b916773cf40e96b384ac8fccaccaf5ae68e7c",
+    "https://github.com/opensiro/vsm-harness-index/blob/964a49b562d3a075e129d9f5853b5dd2e4eb01b8/assessments/di/dimetron-pi-go.md"
+  ],
+  "next_action": "Owner RESUME required before further effects; no publication."
+}
