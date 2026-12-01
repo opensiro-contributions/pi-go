@@ -62,7 +62,7 @@ NOT_MEASURED. Compare manual configuration versus constructor on same pinned spe
 ## 8. Decision / handoff
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-**Decision reason / next permitted step:** Coherent source-native hypothesis; native proof pending. Owner RESUME required for further effects.
+**Decision reason / next permitted step:** Coherent source-native hypothesis; native proof pending. Owner RESUME recorded; exact public consent remains required.
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md) and [roadmap.md](roadmap.md).
-**Rights and publication:** Initial bootstrap DORMANT/PAUSE. Fork Issues disabled; native channel/history/payload checks not run. No external publication, implementation or grade change.
+**Rights and publication:** Owner RESUME recorded, ACTIVE/ALLOW. Fork Issues disabled; original blank Issue channel verified; exact public approval pending. No external publication, implementation or grade change.
 **AI disclosure:** AI-assisted research and hypothetical design; not independently reviewed.

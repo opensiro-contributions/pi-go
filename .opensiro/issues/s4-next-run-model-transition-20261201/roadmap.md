@@ -12,12 +12,14 @@
 - System in focus: Installed TUI planned coding delivery run, root coordinator and delegated workers, local repo and configured providers; adaptation across successive serial /run admissions.
 - Accepted VSM vector: S1=A · S2=A · S3=A · S3*=A · S4=— · S5=—
 - Index catalog: https://github.com/opensiro/vsm-harness-index/blob/964a49b562d3a075e129d9f5853b5dd2e4eb01b8/data/catalog.psv ; one day old, source HEAD equals review ref.
+- Accepted Profile version: 0.2.4
+- Accepted Methodology version: 0.3.8
 - Profile / Skills: 0.2.4 / 0.3.8, accepted record; https://github.com/opensiro/vsm-harness-profile/tree/v0.2.4 ; https://github.com/opensiro/vsm-harness-skills/tree/v0.3.8
 - Protocol: https://github.com/opensiro/upstream/blob/6281adbff6ba8303f9b17db55c7166e02ac21bf6/PROTOCOL.md
 - Repository-wide source map: cmd/pi, internal/agent, tui, cli, acp, a2a, subagent, provider, config, palace, memory, extension, guardrail, eval, session, tools, SOP, docs, CI, specs. Directory survey and targeted decision paths, not exhaustive line-by-line proof.
 
 ## Rights and authority
-MIT https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/LICENSE ; CONTRIBUTING licenses contributions under MIT; no explicit CLA/DCO or AI ban found in inspected root contribution docs/workflows, not legal certification. Original allows forks. Matching fork verified parent and push permission, initial meta absent. DORMANT/PAUSE outside #58 grant; initial bootstrap only. Fork has_issues=false. No further writes/publication without owner RESUME, no product changes.
+MIT https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/LICENSE ; CONTRIBUTING licenses contributions under MIT; no explicit CLA/DCO or AI ban found in inspected root contribution docs/workflows, not legal certification. Original allows forks. Matching fork verified parent and push permission, initial meta absent. Initial DORMANT/PAUSE superseded by explicit owner RESUME on 2026-12-01 at commit 9fb7217a06fd73a450ec51cb5b3181026c14a551; ACTIVE/ALLOW for preparation only. Fork Issues disabled; original Issue route verified blank Issue, no mandatory fields; no publication without exact consent.
 
 ## Existing work / overlap
 Native https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/internal/provider/list_models.go (lifecycle fields may be unknown), https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/internal/tui/model_switch.go manual picker, https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/internal/config/config.go role resolver, https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/internal/tui/run_preflight.go spec validation, https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/internal/eval/eval.md manual evaluator. https://github.com/dimetron/pi-go/blob/660b916773cf40e96b384ac8fccaccaf5ae68e7c/ROADMAP.md lists switching models for plan/run. Original open #383 typed judgment explicitly excludes wiring; #390 gateway parsing, #391 provider options, #364 safety/visibility. Open PR #492 ad90a92220e51c0c2e4fbb4e1ea2573600e5f1d5 changes catalog/MODELS.md; #491 416532baecf555f708aa522986a7530609c6bf52 changes gateway route/test (changed-file evidence, not full behavioral proof). No equivalent C traced. Self-improvement article documents maintainer dogfood outside runtime boundary.
@@ -67,4 +69,12 @@ Matched pinned spec/manual vs constructor with same notice and model set; record
 - External issue: DRAFT — NOT PUBLISHED
 - Working fork: opensiro-contributions/pi-go
 - Case: .opensiro/issues/s4-next-run-model-transition-20261201/
-No public proposal ready: owner PAUSE, fork Issues disabled, history/native payload gates unrun. No implementation or grade change; AI-assisted, no independent review.
+Fork Issue FORK_ISSUES_DISABLED / NOT_PUBLISHED. Original Issue draft preparation under ACTIVE/ALLOW; exact public approval still required. No implementation or grade change; AI-assisted, no independent review.
+
+- Publication review source HEAD: 660b916773cf40e96b384ac8fccaccaf5ae68e7c
+- Publication review action: original_issue
+- Publication review destination: https://github.com/dimetron/pi-go
+- Publication review title SHA256: c7c40a23cf23c9e5e6a2248c67191198caa790e44cad8cc8ac95ff02d0b280ab
+- Publication review history SHA256: a7872853786827c71a62828f5a324147dd6cd420a2838a3d76bddab872234ad0
+- Publication review resolution: NEW_DISTINCT_OUTCOME
+- Publication review rationale: Bounded fork and archive scan found no prior publication; 25 native Issues reviewed by title, relevant #383 and #390 bodies and open PR #492/#491 diff inspected. #383 explicitly excludes decision wiring, #492 regenerates modeldata/MODELS.md, #491 fixes gateway wire naming. Existing manual role config remains baseline. Proposed next-run decision, scoped spawn pin and outcome receipt differ from these; hypothetical benefit, not global novelty proof. No source-established same-outcome Issue. Original blank Issue route verified; no inherited templates found.

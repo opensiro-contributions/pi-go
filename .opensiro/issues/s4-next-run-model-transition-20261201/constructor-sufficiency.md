@@ -23,7 +23,7 @@ PLAN_ONLY · **DRAFT — NOT PUBLISHED**
 | Role resolver and actual child spawn | Scoped trusted override with immutable pin |
 | Gate/run result and eval | Actual selected model/outcome feedback |
 **On-top distinctness:** Retain native resolver and spawn; add scoped decision/effect/feedback, not a generic model selector or global switch.
-**Source ambiguity / rights blockers:** Provider lifecycle population, actual route and child attribution require proof; DORMANT/PAUSE after initial metadata bootstrap; fork Issues disabled.
+**Source ambiguity / rights blockers:** Provider lifecycle population, actual route and child attribution require proof; Owner RESUME recorded; ACTIVE/ALLOW; fork Issues disabled.
 
 ## 3. Minimal complete S4 first-party C construction
 **Required property:** Developer-composable autonomous prospective decision within operator-granted scope, effect at actual next admission and actual outcome before later decision.
@@ -55,7 +55,7 @@ PLAN_ONLY · **DRAFT — NOT PUBLISHED**
 **Validation state:** NOT_RUN
 **Ownership of truth:** Accepted assessment remains Index; original source remains dimetron/pi-go; proposal stored in fork metadata only.
 **Cost status:** NOT_MEASURED
-**Next permitted action:** Owner RESUME before further effects; then native proof and separate exact public approval if desired.
+**Next permitted action:** Owner RESUME recorded; exact public approval remains separate; implementation and native proof later.
 **Human backlink:** [issue.md](issue.md)
 **case receipt:** [roadmap.md](roadmap.md)
 **AI disclosure:** AI-assisted research; source-native test and independent review pending.
